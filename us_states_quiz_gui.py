@@ -448,9 +448,9 @@ class QuizApp:
         # Start button
         start_btn = tk.Button(self.main_frame, text="🚀 START ADVENTURE 🚀", 
                              font=("Helvetica", 18, "bold"),
-                             bg="#e94560", fg="white", padx=40, pady=15,
+                             bg="#ff2d55", fg="white", padx=40, pady=15,
                              command=self.transition_to_menu, cursor="hand2",
-                             activebackground="#c73e54")
+                             activebackground="#ff5277", relief="raised", bd=3)
         self.splash_canvas.create_window(380, 600, window=start_btn)
         
         # Start star animation
@@ -538,13 +538,15 @@ class QuizApp:
         button_frame.pack(pady=30)
         
         start_btn = tk.Button(button_frame, text="START QUIZ", font=("Helvetica", 16, "bold"),
-                             bg="#27ae60", fg="white", padx=40, pady=15,
-                             command=self.start_quiz, cursor="hand2")
+                             bg="#00d26a", fg="white", padx=40, pady=15,
+                             command=self.start_quiz, cursor="hand2",
+                             activebackground="#00ff7f", relief="raised", bd=3)
         start_btn.pack(pady=10)
         
         quit_btn = tk.Button(button_frame, text="QUIT", font=("Helvetica", 12),
-                            bg="#c0392b", fg="white", padx=30, pady=8,
-                            command=self.root.quit, cursor="hand2")
+                            bg="#ff3b30", fg="white", padx=30, pady=8,
+                            command=self.root.quit, cursor="hand2",
+                            activebackground="#ff6961", relief="raised", bd=2)
         quit_btn.pack(pady=10)
         
         # Scoring info
@@ -625,8 +627,9 @@ class QuizApp:
         
         # Submit button
         submit_btn = tk.Button(self.main_frame, text="SUBMIT", font=("Helvetica", 14, "bold"),
-                              bg="#3498db", fg="white", padx=30, pady=10,
-                              command=self.submit_capital_answer, cursor="hand2")
+                              bg="#007aff", fg="white", padx=30, pady=10,
+                              command=self.submit_capital_answer, cursor="hand2",
+                              activebackground="#4da3ff", relief="raised", bd=3)
         submit_btn.pack(pady=20)
     
     def show_capital_question(self):
@@ -644,8 +647,9 @@ class QuizApp:
         
         # Submit button
         submit_btn = tk.Button(self.main_frame, text="SUBMIT", font=("Helvetica", 14, "bold"),
-                              bg="#3498db", fg="white", padx=30, pady=10,
-                              command=self.submit_state_answer, cursor="hand2")
+                              bg="#007aff", fg="white", padx=30, pady=10,
+                              command=self.submit_state_answer, cursor="hand2",
+                              activebackground="#4da3ff", relief="raised", bd=3)
         submit_btn.pack(pady=20)
     
     def show_map_question(self):
@@ -691,8 +695,9 @@ class QuizApp:
         
         # Submit button
         submit_btn = tk.Button(self.main_frame, text="SUBMIT", font=("Helvetica", 14, "bold"),
-                              bg="#3498db", fg="white", padx=30, pady=10,
-                              command=self.submit_map_answer, cursor="hand2")
+                              bg="#007aff", fg="white", padx=30, pady=10,
+                              command=self.submit_map_answer, cursor="hand2",
+                              activebackground="#4da3ff", relief="raised", bd=3)
         submit_btn.pack(pady=10)
     
     def show_map_placeholder(self, frame):
@@ -778,8 +783,9 @@ class QuizApp:
         
         # Next button
         next_btn = tk.Button(self.main_frame, text="NEXT →", font=("Helvetica", 16, "bold"),
-                            bg="#9b59b6", fg="white", padx=40, pady=15,
-                            command=self.next_question, cursor="hand2")
+                            bg="#af52de", fg="white", padx=40, pady=15,
+                            command=self.next_question, cursor="hand2",
+                            activebackground="#c77dff", relief="raised", bd=3)
         next_btn.pack(pady=30)
         self.root.bind('<Return>', lambda e: self.next_question())
         self.root.bind('<space>', lambda e: self.next_question())
@@ -830,8 +836,9 @@ class QuizApp:
         
         # Next button
         next_btn = tk.Button(self.main_frame, text="NEXT →", font=("Helvetica", 16, "bold"),
-                            bg="#9b59b6", fg="white", padx=40, pady=15,
-                            command=self.next_question, cursor="hand2")
+                            bg="#af52de", fg="white", padx=40, pady=15,
+                            command=self.next_question, cursor="hand2",
+                            activebackground="#c77dff", relief="raised", bd=3)
         next_btn.pack(pady=30)
         self.root.bind('<Return>', lambda e: self.next_question())
         self.root.bind('<space>', lambda e: self.next_question())
@@ -890,13 +897,15 @@ class QuizApp:
             self.root.after(100, self.show_menu)
         
         play_again_btn = tk.Button(button_frame, text="PLAY AGAIN", font=("Helvetica", 14, "bold"),
-                                  bg="#27ae60", fg="white", padx=30, pady=10,
-                                  command=play_again, cursor="hand2")
+                                  bg="#00d26a", fg="white", padx=30, pady=10,
+                                  command=play_again, cursor="hand2",
+                                  activebackground="#00ff7f", relief="raised", bd=3)
         play_again_btn.pack(side=tk.LEFT, padx=10)
         
         quit_btn = tk.Button(button_frame, text="QUIT", font=("Helvetica", 14, "bold"),
-                            bg="#c0392b", fg="white", padx=30, pady=10,
-                            command=self.root.quit, cursor="hand2")
+                            bg="#ff3b30", fg="white", padx=30, pady=10,
+                            command=self.root.quit, cursor="hand2",
+                            activebackground="#ff6961", relief="raised", bd=2)
         quit_btn.pack(side=tk.LEFT, padx=10)
 
 
